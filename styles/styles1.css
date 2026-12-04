@@ -1,7 +1,7 @@
 @charset "UTF-8";
 header, nav, main, footer { display: block;} /*displays elements as block*/
 body { background-image: url(../images/background.jpg); /*showcases castles in background with blurred effect*/
-	   backdrop-filter: blur(1px); /*adds filter to background-image*/
+	   backdrop-filter: blur(5px); /*adds filter to background-image*/
 	   background-size: cover; /*adjusts size of background-image*/
        font-family: "Garamond"; /*changes text font*/
 }
@@ -73,7 +73,7 @@ nav li { padding-bottom: 5px;
          font-weight: bold; /*changes font to bold*/
 }
 nav a { text-decoration: none; }/*adds no decoration to links*/
-nav a:link { color: rgb(255, 0, 0); }/*sets all links to yellow*/
+nav a:link { color: rgb(0, 0, 0); }/*sets all links to black*/
 nav a:visited{ color: black; }/*sets all visSited links to black*/
 
 main { 	  display: flex; /*displays main as flex*/

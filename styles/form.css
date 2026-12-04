@@ -21,9 +21,9 @@ fieldset{
 	background-color: white;
 }
 textarea{
-	min-width: 375px;
-	max-width: 660px;
-	min-height: 75px;
+	min-width: 350px;
+	max-width: 375px;
+	min-height: 50px;
 	max-height: 75px;
 }
 div.formRow{

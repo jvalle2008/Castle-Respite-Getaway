@@ -1,0 +1,39 @@
+#countdown {
+	position: absolute;
+	z-index: 1000;
+    background-color: rgb(11,17,125);
+    color: white;
+	text-align: center;
+	top: 550px;
+	right: 820px;
+	left: -5px;
+    padding: 30px;
+    margin: 20px auto;
+    width: 210px;
+	height: 130px;
+    border-radius: 10px;
+	box-shadow: none;
+	transition: width 200ms, height 200ms, left 200ms;
+}
+#countdown:hover {
+	box-shadow: 0px 0px 10px rgb(11,17,125);
+}
+#countdown a{
+	color: white;
+	font-size: 1.5em;
+	text-shadow: none;
+	transition: all 200ms;
+}
+#countdown a:hover{
+	color: yellow;
+	font-size: 2em;
+	text-shadow: 0px 0px 10px white;
+}
+
+@media screen and (max-width: 768px){
+	#countdown {
+		width: 175px;
+		height: 200px;
+		left: 8px;
+	}
+}
