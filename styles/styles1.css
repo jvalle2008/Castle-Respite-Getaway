@@ -1,7 +1,7 @@
 @charset "UTF-8";
 header, nav, main, footer { display: block;} /*displays elements as block*/
 body { background-image: url(../images/background.jpg); /*showcases castles in background with blurred effect*/
-	   backdrop-filter: blur(5px); /*adds filter to background-image*/
+	   backdrop-filter: blur(1px); /*adds filter to background-image*/
 	   background-size: cover; /*adjusts size of background-image*/
        font-family: "Garamond"; /*changes text font*/
 }
@@ -130,6 +130,15 @@ article:first-of-type:first-letter {
 	font-family: bold, "Times New Roman";
 }
 
+#map {
+	width: 100%;
+	max-width: 1080px;
+    height: 500px;
+    border: none;
+    margin: 0px auto;
+}
+
+
 footer { background-color: rgb(250,210,10); /*sets color of the footer*/
        margin: auto; /*adjusts margin, padding, font size, and font style*/
        padding: 20px;
@@ -173,4 +182,3 @@ footer { background-color: rgb(250,210,10); /*sets color of the footer*/
 		background-image: none;
 		background-color: rgb(128,8,8);
 	}
-}
